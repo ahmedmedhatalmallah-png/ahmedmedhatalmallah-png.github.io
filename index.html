@@ -142,6 +142,7 @@ nav a.act{color:#fff;background:rgba(0,209,255,.18);box-shadow:inset 0 -2px 0 va
 .cico .ic{width:22px;height:22px;font-size:22px;flex:none}
 .cl .ic{font-size:30px;color:var(--cyan)}
 .contact .cl a.m{margin:0;font-size:clamp(14px,4.2vw,52px);word-break:normal}
+.cl:has(.phone-label){display:grid;grid-template-columns:46px minmax(0,1fr);column-gap:16px;align-items:center}.cl:has(.phone-label)>div{display:contents}.cl:has(.phone-label) .phone-label{grid-column:2;grid-row:1;margin-bottom:2px}.cl:has(.phone-label) .cico{grid-column:1;grid-row:2}.cl:has(.phone-label) a.m{grid-column:2;grid-row:2}
 .phone-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;width:100%}
 .phone-label{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);font-weight:700;margin-bottom:5px}
 .cert-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
